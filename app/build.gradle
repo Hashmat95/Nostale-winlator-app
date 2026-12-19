@@ -5,7 +5,7 @@ android {
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.winlator'
+        applicationId 'com.nostale.winlator'
         minSdkVersion 26
         targetSdkVersion 28
         versionCode 34
